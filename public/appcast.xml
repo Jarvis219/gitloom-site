@@ -3,6 +3,26 @@
     <channel>
         <title>GitLoom</title>
         <item>
+            <title>1.2.1</title>
+            <pubDate>Fri, 04 Dec 2026 08:11:17 +0700</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+
+<li>Dragging a branch that is checked out in another worktree onto the current branch (e.g. *Rebase feature onto develop* while on develop) works: the worktree opens in its tab, or comes forward if it is already open, and the rebase, merge or cherry-pick runs there. It used to fail because git won't check out one branch in two worktrees.</li>
+<li>Dragging the terminal's top edge, or the edge of the detail panel placed under the graph, no longer makes the panel and the terminal's text jump up and down.</li>
+<li>Remote branches on origin show without “origin/” in the graph (the cloud icon says they are on the remote); other remotes keep their name. The right-click item is now *Copy Branch Name* (*Copy Tag Name* for tags) and copies a remote branch without the remote, e.g. `fix/x` for `origin/fix/x`.</li>
+<li>The bird avatars are bolder: stronger colours and the beak, eyes, crest, wings or tail each species is known by drawn larger, so authors are easier to tell apart in the graph, in light and dark mode.</li>
+<li>Toolbar labels (Settings ▸ Layout ▸ Labels ▸ *Icon and text when there is room*) now appear as soon as the buttons with their labels actually fit, measured for your language, text size and set of buttons, instead of only above a fixed width.</li>
+<li>The Undo button in the toolbar has its label under the icon and dims when there is nothing to undo, like the other buttons (it showed “↶ Undo” side by side, always bright).</li>
+
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Jarvis219/gitloom-site/releases/download/v1.2.1/GitLoom-1.2.1.zip" length="18912151" type="application/octet-stream" sparkle:edSignature="ADy50traQN96NmYJAtlKXZNAZJm7LdAHuC5uqgKMYQs+vKeb2VJsYwLfi4YN1ANDznsEVTM0Cf0Q8JRk5wbEAg=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Sat, 28 Nov 2026 15:42:48 +0700</pubDate>
             <sparkle:version>6</sparkle:version>
