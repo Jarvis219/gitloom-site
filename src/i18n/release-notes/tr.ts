@@ -1,5 +1,26 @@
 // Turkish release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.2.2': [
+    'Bir dalı uzak bir dalın üzerine bırakmak (kenar çubuğunda ya da grafikteki bulutlu bir etikete), yerel bir dala bırakınca sunulanları sunuyor: *İt* ve *Pull Request Oluştur* seçeneklerinin yanında *… Dalını origin/main Üzerine Yeniden Temellendir*, *Etkileşimli Rebase*, *origin/main Dalını … Dalına Birleştir* ve *İleri Sar* (eskiden yalnızca o ikisi vardı). Dal kendi uzak dalına bırakıldığında *İt* ilk sırada kalıyor; başka bir dala bırakıldığında aşağı iniyor, böylece ⌥ ile bırakmak artık bir özellik dalını doğrudan origin/main’e itmiyor.',
+    'Sürüklenen bir dalı, commit’i ya da stash’i grafiğin ya da bir kenar çubuğu grubunun üst veya alt kenarına yakın tutmak listeyi kaydırıyor, kenara yaklaştıkça daha hızlı. Böylece ekranın dışında kalan bir dalın üzerine bırakabiliyorsun.',
+    'origin/main’den (ya da sonradan izlediği başka bir paylaşılan daldan) oluşturulmuş bir dalı itmek, nereye itileceğini soruyor ve ilk olarak dalın kendi adını öneriyor. Eskiden dalın commit’lerini doğrudan origin/main’e itiyordu. İtme sonrasındaki bildirim, uzak dalın adı farklıysa onu belirtiyor.',
+    'Komut paletindeki *origin/… Dalına Geç* çalışıyor (her seferinde “Git bunu yapamadı” hatasıyla başarısız oluyordu).',
+    'Yerel dalında yalnızca itilmemiş commit’ler olan bir uzak dala çift tıklamak sadece o dala geçiyor; “ayrıştı. Sıfırlansın mı?” sorusu, uzak dalda sende olmayan commit’ler bulunduğu durumlar için duruyor.',
+    'İptal etmek, çakışmalar zaten çözülmüşse her zaman önce soruyor; bir pull’dan sonra, uygulamayı yeniden açtıktan sonra ya da terminalde başlatılmış bir merge için de (eskiden hemen iptal ediyordu ve çözümler kayboluyordu).',
+    '*Amend* kutusunu işaretlemek her zaman son commit’in mesajını gösteriyor, formda bir şablon ya da taslak olsa bile; eskiden commit o metinle yapılıyordu. Amend işaretini kaldırdığında ya da amend’den sonra taslak geri geliyor.',
+    '*Tümünü Hazırla* ve *Tümünü Hazırlıktan Çıkar*, bir filtre yazılıyken gösterilen dosyalar üzerinde çalışıyor (eskiden gizli dosyalar dahil her şeyi hazırlıyordu); filtre alanı bir filtre uygulandığı sürece yerinde kalıyor, böylece her zaman temizlenebiliyor.',
+    'Klavyeyle hazırlamak yerini koruyor: Space’ten sonra sıradaki dosya seçiliyor, böylece ↓ Space ↓ Space listede aşağı doğru ilerliyor (eskiden ↓ ilk dosyaya geri atlıyordu).',
+    'Çözülmüş bir çakışmayı kaydetmek, her seferinde listeye dönmek yerine çakışma içeren sıradaki dosyayı açıyor.',
+    'İkinci bir pencerede dal sürüklemek, ilk pencerenin kenar çubuğundaki bir sürüklemeden sonra da çalışıyor (grafikteki bir sürükleme bitene kadar orada bırakma kabul edilmiyordu).',
+  ],
+  '1.2.1': [
+    'Başka bir worktree’de etkin olan bir dalı geçerli dalın üzerine sürüklemek (örneğin develop’tayken *feature Dalını develop Üzerine Yeniden Temellendir*) çalışıyor: worktree kendi sekmesinde açılıyor ya da zaten açıksa öne geliyor ve rebase, merge ya da cherry-pick orada çalışıyor. Eskiden başarısız oluyordu, çünkü git aynı dalın iki worktree’de etkin olmasına izin vermiyor.',
+    'Terminalin üst kenarını ya da grafiğin altına yerleştirilmiş ayrıntı panelinin kenarını sürüklemek artık panelin ve terminal metninin aşağı yukarı zıplamasına yol açmıyor.',
+    'origin üzerindeki uzak dallar grafikte “origin/” olmadan görünüyor (bulut simgesi uzakta olduklarını gösteriyor); diğer uzak depolar adlarını koruyor. Sağ tık menüsündeki öğe artık *Dal Adını Kopyala* (etiketler için *Etiket Adını Kopyala*) ve uzak dalı uzak depo adı olmadan kopyalıyor; örneğin `origin/fix/x` için `fix/x`.',
+    'Kuş avatarları daha belirgin: daha güçlü renkler ve her türün tanındığı gaga, gözler, sorguç, kanatlar ya da kuyruk daha büyük çizildi; böylece yazarları grafikte, açık ve koyu modda ayırt etmek daha kolay.',
+    'Araç çubuğu etiketleri (Ayarlar ▸ Yerleşim ▸ Etiketler ▸ *Yer olduğunda simge ve metin*) artık düğmeler etiketleriyle birlikte gerçekten sığdığı anda görünüyor; yalnızca sabit bir genişliğin üzerinde değil, senin dilin, metin boyutun ve düğme setin için ölçülerek.',
+    'Araç çubuğundaki Geri Al düğmesinin etiketi simgenin altında ve geri alınacak bir şey olmadığında diğer düğmeler gibi soluklaşıyor (eskiden “↶ Geri Al” yan yana ve hep parlak görünüyordu).',
+  ],
   '1.2.0': [
     'Grafikteki dal etiketleri, uygulamanın bitişini kaçırdığı bir sürüklemeden sonra artık soluk kalmıyor (etkin dal devre dışı gibi görünüyordu). Bir squash’ın bildirimdeki *Squash’ı İptal Et* düğmesi artık çubuktaki gibi önce soruyor.',
     'Pull yapmak ya da main’i origin/main’e taşımak, elle kopyaladığın dosyalarda artık takılmıyor: yoldaki her dosya zaten gelen içeriğin aynısına sahipse mesaj bunu söylüyor ve *Dosyaları Değiştir ve Yeniden Dene* işlemi tamamlıyor. Yolda izlenmeyen dosyalar varsa mesaj artık onları taşımanı ya da silmeni söylüyor ve işe yaramayacak bir stash önermiyor.',

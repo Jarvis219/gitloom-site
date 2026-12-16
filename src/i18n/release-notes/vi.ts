@@ -1,5 +1,26 @@
 // Vietnamese release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.2.2': [
+    'Thả một branch lên branch remote (trong sidebar, hoặc lên nhãn có hình đám mây trong đồ thị) giờ có đủ các lựa chọn như khi thả lên branch local: *Rebase … lên origin/main*, *Rebase tương tác*, *Merge origin/main vào …* và *Fast-forward*, bên cạnh *Push* và *Tạo pull request* (trước đây chỉ có hai mục này). *Push* vẫn đứng đầu khi branch được thả lên chính branch remote của nó; thả lên branch khác thì mục này lùi xuống, nên giữ ⌥ khi thả không còn push thẳng một feature branch lên origin/main.',
+    'Giữ branch, commit hoặc stash đang kéo ở gần mép trên hoặc mép dưới của đồ thị hay của một nhóm trong sidebar sẽ cuộn danh sách, càng gần mép càng nhanh, để bạn thả được lên branch nằm ngoài màn hình.',
+    'Push trên branch tạo từ origin/main (hoặc từ một branch dùng chung khác mà nó sẽ theo dõi) sẽ hỏi push lên đâu, gợi ý đầu tiên là chính tên branch. Trước đây các commit của branch bị push thẳng lên origin/main. Thông báo sau khi push ghi rõ tên branch remote khi tên này khác.',
+    '*Checkout origin/…* trong bảng lệnh đã hoạt động (trước đây luôn thất bại với “Git không thực hiện được”).',
+    'Nhấp đúp vào branch remote mà branch local của nó chỉ có commit chưa push sẽ chỉ chuyển sang branch đó; câu hỏi “đã lệch nhau. Reset?” chỉ còn hiện khi remote có commit mà bạn chưa có.',
+    'Huỷ bỏ luôn hỏi trước khi đã có xung đột được giải quyết, kể cả sau khi pull, sau khi mở lại app, hoặc với một merge bắt đầu từ terminal (trước đây nó huỷ ngay và phần đã giải quyết bị mất).',
+    'Chọn *Amend* luôn hiện message của commit gần nhất, kể cả khi form đang có template hoặc bản nháp, vốn trước đây bị commit đè lên message đó. Bản nháp quay lại khi bạn bỏ chọn Amend hoặc sau khi amend.',
+    '*Stage tất cả* và *Unstage tất cả* tác động lên các file đang hiển thị khi có bộ lọc (trước đây chúng stage mọi thứ, kể cả file bị ẩn); ô lọc vẫn hiện khi bộ lọc còn hiệu lực, nên lúc nào cũng xoá được.',
+    'Stage bằng bàn phím giữ nguyên vị trí: sau Space, file kế tiếp được chọn, nên ↓ Space ↓ Space đi dần xuống danh sách (trước đây ↓ nhảy về file đầu tiên).',
+    'Lưu một xung đột đã giải quyết sẽ mở file còn xung đột kế tiếp thay vì quay lại danh sách mỗi lần.',
+    'Kéo branch trong cửa sổ thứ hai hoạt động sau một lần kéo trong sidebar của cửa sổ thứ nhất (trước đây thả ở đó bị từ chối cho tới khi một lần kéo trong đồ thị kết thúc).',
+  ],
+  '1.2.1': [
+    'Kéo một branch đang được checkout ở worktree khác lên branch hiện tại (ví dụ *Rebase feature lên develop* khi đang ở develop) đã hoạt động: worktree mở trong tab của nó, hoặc được đưa lên trước nếu đã mở, và rebase, merge hay cherry-pick chạy ở đó. Trước đây thao tác này thất bại vì git không cho checkout một branch ở hai worktree.',
+    'Kéo mép trên của terminal, hoặc mép của panel chi tiết đặt dưới đồ thị, không còn làm panel và chữ trong terminal nhảy lên nhảy xuống.',
+    'Branch remote trên origin hiển thị trong đồ thị không kèm “origin/” (biểu tượng đám mây cho biết chúng nằm trên remote); các remote khác vẫn giữ tên. Mục trong menu chuột phải giờ là *Sao chép tên branch* (*Sao chép tên tag* với tag) và sao chép branch remote không kèm tên remote, ví dụ `fix/x` cho `origin/fix/x`.',
+    'Avatar chim đậm nét hơn: màu mạnh hơn, và mỏ, mắt, mào, cánh hay đuôi đặc trưng của từng loài được vẽ to hơn, nên dễ phân biệt các tác giả trong đồ thị hơn, ở cả chế độ sáng và tối.',
+    'Nhãn trên thanh công cụ (Cài đặt ▸ Bố cục ▸ Nhãn ▸ *Biểu tượng và chữ khi đủ chỗ*) giờ hiện ngay khi các nút cùng nhãn thật sự vừa chỗ, tính theo ngôn ngữ, cỡ chữ và bộ nút của bạn, thay vì chỉ khi vượt một độ rộng cố định.',
+    'Nút Hoàn tác trên thanh công cụ có nhãn nằm dưới biểu tượng và mờ đi khi không có gì để hoàn tác, giống các nút khác (trước đây nó hiện “↶ Hoàn tác” nằm ngang và luôn sáng).',
+  ],
   '1.2.0': [
     'Nhãn branch trong đồ thị không còn bị mờ mãi sau một lần kéo mà app bỏ lỡ lúc kết thúc (branch đang checkout trông như bị vô hiệu hoá). Nút *Huỷ bỏ squash* trong thông báo của squash giờ hỏi trước, giống thanh squash.',
     'Pull, hoặc đưa main lên origin/main, không còn bị kẹt vì những file bạn đã tự tay chép vào: khi mọi file cản đường đã có đúng nội dung sắp nhận, thông báo sẽ nói vậy và *Thay file và thử lại* hoàn tất việc đó. Khi file chưa được theo dõi cản đường, thông báo giờ bảo bạn di chuyển hoặc xoá chúng, và không còn đề nghị stash vốn chẳng giúp được gì.',

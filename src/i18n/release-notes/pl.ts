@@ -1,5 +1,26 @@
 // Polish release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.2.2': [
+    'Upuszczenie gałęzi na gałąź zdalną (w pasku bocznym lub na etykietę z chmurką w grafie) proponuje to samo co upuszczenie na gałąź lokalną: *Rebase … na origin/main*, *Interaktywny rebase*, *Scal origin/main z …* i *Przewiń do przodu*, oprócz *Wypchnij* i *Utwórz pull request* (wcześniej były tylko te dwie pozycje). *Wypchnij* zostaje na pierwszym miejscu, gdy gałąź jest upuszczana na własną gałąź zdalną; przy innej przesuwa się niżej, więc upuszczenie z ⌥ nie wypycha już gałęzi roboczej prosto na origin/main.',
+    'Przytrzymanie przeciąganej gałęzi, commita lub stasha przy górnej lub dolnej krawędzi grafu albo grupy w pasku bocznym przewija widok, tym szybciej, im bliżej krawędzi, dzięki czemu można upuścić na gałąź, która była poza ekranem.',
+    'Wypchnięcie gałęzi utworzonej z origin/main (lub z innej wspólnej gałęzi, którą wtedy śledzi) pyta, dokąd wypchnąć, i najpierw proponuje nazwę samej gałęzi. Wcześniej commity gałęzi trafiały prosto na origin/main. Powiadomienie po wypchnięciu podaje nazwę gałęzi zdalnej, gdy jest inna.',
+    '*Przełącz na origin/…* w palecie poleceń działa (zawsze kończyło się błędem „Git nie mógł tego zrobić”).',
+    'Dwukrotne kliknięcie gałęzi zdalnej, której gałąź lokalna ma tylko niewypchnięte commity, po prostu na nią przełącza; pytanie „rozeszły się. Zresetować?” pojawia się tylko wtedy, gdy gałąź zdalna ma commity, których nie masz.',
+    'Przerwanie najpierw prosi o potwierdzenie zawsze, gdy konflikty zostały już rozwiązane, także po ściągnięciu zmian, po ponownym otwarciu aplikacji i przy scalaniu rozpoczętym w terminalu (wcześniej przerywało od razu i rozwiązania przepadały).',
+    'Zaznaczenie *Amend* zawsze pokazuje opis ostatniego commita, także wtedy, gdy w formularzu był szablon lub szkic, który wcześniej trafiał do commita zamiast niego. Szkic wraca po odznaczeniu Amend albo po wykonaniu amend.',
+    '*Dodaj wszystko do indeksu* i *Usuń wszystko z indeksu* działają na widocznych plikach, gdy wpisany jest filtr (wcześniej obejmowały wszystko, łącznie z ukrytymi plikami); pole filtra pozostaje widoczne, dopóki filtr jest aktywny, więc zawsze można go wyczyścić.',
+    'Dodawanie do indeksu z klawiatury nie gubi pozycji: po Space zaznaczony jest następny plik, więc ↓ Space ↓ Space przechodzi w dół listy (wcześniej ↓ wracało do pierwszego pliku).',
+    'Zapisanie rozwiązanego konfliktu otwiera następny plik z konfliktami, zamiast za każdym razem wracać do listy.',
+    'Przeciąganie gałęzi w drugim oknie działa po przeciągnięciu w pasku bocznym pierwszego okna (upuszczenia były tam odrzucane, dopóki nie zakończyło się przeciąganie w grafie).',
+  ],
+  '1.2.1': [
+    'Przeciągnięcie gałęzi, na którą przełączone jest inne worktree, na bieżącą gałąź (np. *Rebase feature na develop*, gdy jesteś na develop) działa: worktree otwiera się w swojej karcie albo wychodzi na pierwszy plan, jeśli jest już otwarte, i tam wykonuje się rebase, scalenie lub cherry-pick. Wcześniej kończyło się to błędem, bo git nie pozwala przełączyć dwóch worktree na tę samą gałąź.',
+    'Przeciąganie górnej krawędzi terminala albo krawędzi panelu szczegółów umieszczonego pod grafem nie powoduje już skakania panelu i tekstu terminala w górę i w dół.',
+    'Gałęzie zdalne z origin są pokazywane w grafie bez „origin/” (ikona chmurki mówi, że są na zdalnym repozytorium); inne zdalne repozytoria zachowują nazwę. Pozycja w menu kontekstowym to teraz *Kopiuj nazwę gałęzi* (*Kopiuj nazwę tagu* dla tagów) i kopiuje gałąź zdalną bez nazwy zdalnego repozytorium, np. `fix/x` dla `origin/fix/x`.',
+    'Awatary ptaków są wyrazistsze: mocniejsze kolory, a dziób, oczy, czub, skrzydła lub ogon, po których rozpoznaje się dany gatunek, są narysowane większe, dzięki czemu łatwiej odróżnić autorów w grafie, w trybie jasnym i ciemnym.',
+    'Etykiety paska narzędzi (Ustawienia ▸ Układ ▸ Etykiety ▸ *Ikona i tekst, gdy jest miejsce*) pojawiają się teraz, gdy tylko przyciski z etykietami faktycznie się mieszczą, co jest mierzone dla twojego języka, rozmiaru tekstu i zestawu przycisków, a nie dopiero powyżej stałej szerokości.',
+    'Przycisk Cofnij w pasku narzędzi ma etykietę pod ikoną i przygasa, gdy nie ma czego cofać, tak jak pozostałe przyciski (wcześniej pokazywał „↶ Cofnij” obok siebie i zawsze był jasny).',
+  ],
   '1.2.0': [
     'Etykiety gałęzi w grafie nie zostają już wyblakłe po przeciągnięciu, którego zakończenia aplikacja nie zauważyła (bieżąca gałąź wyglądała na wyłączoną). *Przerwij squash* w powiadomieniu o squashu najpierw prosi o potwierdzenie, tak jak na pasku.',
     'Ściąganie lub przesuwanie main na origin/main nie utyka już na plikach skopiowanych wcześniej ręcznie: gdy każdy blokujący plik ma dokładnie przychodzącą zawartość, komunikat to mówi, a *Zastąp pliki i spróbuj ponownie* kończy operację. Gdy przeszkadzają pliki nieśledzone, komunikat każe je przenieść lub usunąć i nie proponuje już stash, który by nie pomógł.',

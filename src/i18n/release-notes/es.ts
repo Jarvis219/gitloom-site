@@ -1,5 +1,26 @@
 // Spanish release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.2.2': [
+    'Soltar una rama sobre una rama remota (en la barra lateral, o sobre una etiqueta con nube en el grafo) ofrece lo mismo que soltarla sobre una rama local: *Rebase de … sobre origin/main*, *Rebase interactivo*, *Fusionar origin/main en …* y *Fast-forward*, además de *Push* y *Crear pull request* (antes solo ofrecía esas dos). *Push* sigue en primer lugar cuando la rama se suelta sobre su propia rama remota; sobre otra baja de posición, así que soltar con ⌥ ya no hace push de una rama de trabajo directamente a origin/main.',
+    'Mantener una rama, un commit o un stash arrastrado cerca del borde superior o inferior del grafo o de un grupo de la barra lateral desplaza la vista, más rápido cuanto más cerca del borde, para que puedas soltarlo sobre una rama que quedaba fuera de la pantalla.',
+    'Hacer push en una rama creada a partir de origin/main (o de otra rama compartida, a la que entonces sigue) pregunta adónde hacer push y propone primero el nombre de la propia rama. Antes enviaba los commits de la rama directamente a origin/main. El aviso tras un push nombra la rama remota cuando es distinta.',
+    '*Hacer checkout de origin/…* en la paleta de comandos funciona (siempre fallaba con “Git no pudo hacer eso”).',
+    'Hacer doble clic en una rama remota cuya rama local solo tiene commits sin enviar simplemente cambia a ella; la pregunta “han divergido. ¿Hacer reset?” se reserva para cuando el remoto tiene commits que te faltan.',
+    'Abortar pregunta primero siempre que ya haya conflictos resueltos, también después de un pull, tras volver a abrir la app o en un merge iniciado en un terminal (antes abortaba al instante y las resoluciones se perdían).',
+    'Marcar *Amend* siempre muestra el mensaje del último commit, también cuando el formulario tenía una plantilla o un borrador, que antes acababa sustituyendo ese mensaje en el commit. El borrador vuelve al desmarcar Amend o después del amend.',
+    '*Preparar todo* y *Quitar todo de preparados* actúan sobre los archivos mostrados cuando hay un filtro escrito (antes preparaban todo, incluidos los archivos ocultos); el campo de filtro permanece mientras haya un filtro aplicado, así que siempre se puede borrar.',
+    'Preparar con el teclado conserva la posición: tras Space queda seleccionado el archivo siguiente, así que ↓ Space ↓ Space recorre la lista hacia abajo (antes ↓ saltaba al primer archivo).',
+    'Guardar un conflicto resuelto abre el siguiente archivo con conflictos en lugar de volver cada vez a la lista.',
+    'Arrastrar una rama en una segunda ventana funciona después de un arrastre en la barra lateral de la primera (allí no se aceptaba soltar hasta que terminaba un arrastre en el grafo).',
+  ],
+  '1.2.1': [
+    'Arrastrar una rama que está en checkout en otro worktree sobre la rama actual (p. ej. *Rebase de feature sobre develop* estando en develop) funciona: el worktree se abre en su pestaña, o pasa al frente si ya está abierto, y el rebase, el merge o el cherry-pick se ejecuta allí. Antes fallaba porque git no permite tener la misma rama en checkout en dos worktrees.',
+    'Arrastrar el borde superior del terminal, o el borde del panel de detalle colocado bajo el grafo, ya no hace que el panel y el texto del terminal salten arriba y abajo.',
+    'Las ramas remotas de origin se muestran sin “origin/” en el grafo (el icono de nube indica que están en el remoto); los demás remotos conservan su nombre. La opción del menú contextual ahora es *Copiar nombre de la rama* (*Copiar nombre de la etiqueta* para las etiquetas) y copia una rama remota sin el remoto, p. ej. `fix/x` para `origin/fix/x`.',
+    'Los avatares de aves son más marcados: colores más intensos y el pico, los ojos, la cresta, las alas o la cola que distinguen a cada especie dibujados más grandes, para que sea más fácil distinguir a los autores en el grafo, en modo claro y oscuro.',
+    'Las etiquetas de la barra de herramientas (Ajustes ▸ Disposición ▸ Etiquetas ▸ *Icono y texto cuando haya espacio*) ahora aparecen en cuanto los botones con sus etiquetas caben de verdad, según tu idioma, tamaño de texto y conjunto de botones, en lugar de solo por encima de un ancho fijo.',
+    'El botón Deshacer de la barra de herramientas tiene su etiqueta bajo el icono y se atenúa cuando no hay nada que deshacer, como los demás botones (antes mostraba “↶ Deshacer” en línea y siempre resaltado).',
+  ],
   '1.2.0': [
     'Las etiquetas de rama en el grafo ya no se quedan atenuadas tras un arrastre cuyo final la app no detectó (la rama actual parecía desactivada). *Abortar squash* en el aviso ahora pide confirmación, como en la barra.',
     'Hacer pull, o mover main a origin/main, ya no se atasca con archivos que ya copiaste a mano: cuando cada archivo que estorba ya tiene exactamente el contenido entrante, el mensaje lo dice y *Reemplazar archivos y reintentar* termina la operación. Cuando estorban archivos sin seguimiento, el mensaje ahora indica que los muevas o los elimines, y ya no ofrece un stash que no ayudaría.',

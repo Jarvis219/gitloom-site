@@ -1,5 +1,26 @@
 // Brazilian Portuguese release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.2.2': [
+    'Soltar uma branch em uma branch remota (na barra lateral, ou em um rótulo com nuvem no grafo) oferece o mesmo que soltá-la em uma branch local: *Rebase de … sobre origin/main*, *Rebase Interativo*, *Mesclar origin/main em …* e *Fast-forward*, além de *Push* e *Criar Pull Request* (antes só oferecia esses dois). *Push* continua em primeiro quando a branch é solta na própria branch remota; em outra, ele desce na lista, então soltar com ⌥ não faz mais push de uma feature branch direto para origin/main.',
+    'Segurar uma branch, um commit ou um stash arrastado perto da borda superior ou inferior do grafo ou de um grupo da barra lateral faz a lista rolar, mais rápido quanto mais perto da borda, para você poder soltar em uma branch que estava fora da tela.',
+    'O push em uma branch criada a partir de origin/main (ou de outra branch compartilhada, que ela passa a rastrear) pergunta para onde enviar, começando pelo nome da própria branch. Antes, os commits da branch iam direto para origin/main. O aviso depois de um push informa o nome da branch remota quando ele é diferente.',
+    '*Fazer Checkout de origin/…* na paleta de comandos funciona (sempre falhava com “O Git não conseguiu fazer isso”).',
+    'Clicar duas vezes em uma branch remota cuja branch local só tem commits ainda não enviados apenas muda para ela; a pergunta “divergiram. Fazer reset?” fica para quando o remoto tem commits que você não tem.',
+    'Abortar pergunta antes sempre que já houver conflitos resolvidos, também depois de um pull, depois de reabrir o app ou em um merge iniciado no terminal (antes abortava na hora e as resoluções se perdiam).',
+    'Marcar *Amend* sempre mostra a mensagem do último commit, também quando o formulário tinha um modelo ou um rascunho, que antes acabava substituindo a mensagem no commit. O rascunho volta quando você desmarca Amend ou depois do amend.',
+    '*Adicionar Tudo ao Stage* e *Remover Tudo do Stage* agem sobre os arquivos exibidos quando há um filtro digitado (antes adicionavam tudo, inclusive arquivos ocultos); o campo de filtro permanece enquanto um filtro está aplicado, para que sempre dê para limpá-lo.',
+    'Adicionar ao stage pelo teclado mantém a posição: depois de Space, o próximo arquivo fica selecionado, então ↓ Space ↓ Space percorre a lista para baixo (antes ↓ voltava para o primeiro arquivo).',
+    'Salvar um conflito resolvido abre o próximo arquivo com conflitos em vez de voltar para a lista toda vez.',
+    'Arrastar uma branch em uma segunda janela funciona depois de um arraste na barra lateral da primeira (lá, soltar era recusado até terminar um arraste no grafo).',
+  ],
+  '1.2.1': [
+    'Arrastar uma branch que está em checkout em outro worktree para a branch atual (por exemplo, *Rebase de feature sobre develop* estando em develop) funciona: o worktree abre na aba dele, ou vem para a frente se já estiver aberto, e o rebase, merge ou cherry-pick roda lá. Antes falhava porque o git não faz checkout da mesma branch em dois worktrees.',
+    'Arrastar a borda superior do terminal, ou a borda do painel de detalhes colocado abaixo do grafo, não faz mais o painel e o texto do terminal pularem para cima e para baixo.',
+    'As branches remotas em origin aparecem sem “origin/” no grafo (o ícone de nuvem indica que estão no remoto); os outros remotos mantêm o nome. O item do menu de contexto agora é *Copiar Nome da Branch* (*Copiar Nome da Tag* para tags) e copia uma branch remota sem o remoto, por exemplo `fix/x` para `origin/fix/x`.',
+    'Os avatares de pássaros estão mais marcantes: cores mais fortes e o bico, os olhos, a crista, as asas ou a cauda que caracterizam cada espécie desenhados maiores, para que seja mais fácil distinguir os autores no grafo, nos modos claro e escuro.',
+    'Os rótulos da barra de ferramentas (Ajustes ▸ Layout ▸ Rótulos ▸ *Ícone e texto quando houver espaço*) agora aparecem assim que os botões com seus rótulos realmente cabem, medidos para o seu idioma, tamanho de texto e conjunto de botões, em vez de só acima de uma largura fixa.',
+    'O botão Desfazer na barra de ferramentas tem o rótulo embaixo do ícone e fica esmaecido quando não há nada para desfazer, como os outros botões (antes mostrava “↶ Desfazer” lado a lado, sempre destacado).',
+  ],
   '1.2.0': [
     'Os rótulos de branch no grafo não ficam mais esmaecidos depois de um arraste cujo fim o app perdeu (a branch em checkout parecia desativada). *Abortar Squash* no aviso de um squash agora pede confirmação antes, como na barra.',
     'Fazer pull, ou mover a main para origin/main, não trava mais em arquivos que você já copiou à mão: quando todo arquivo no caminho já tem exatamente o conteúdo que está chegando, a mensagem diz isso e *Substituir arquivos e tentar de novo* conclui a operação. Quando arquivos não rastreados estão no caminho, a mensagem agora diz para movê-los ou apagá-los, e não oferece mais um stash que não ajudaria.',

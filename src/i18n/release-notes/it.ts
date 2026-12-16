@@ -1,5 +1,26 @@
 // Italian release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.2.2': [
+    'Rilasciare un branch su un branch remoto (nella barra laterale, o su un’etichetta con la nuvola nel grafo) offre le stesse azioni del rilascio su un branch locale: *Rebase di … su origin/main*, *Rebase interattivo*, *Merge di origin/main in …* e *Fast-forward*, oltre a *Push* e *Crea pull request* (prima offriva solo queste due). *Push* resta in cima quando il branch viene rilasciato sul proprio branch remoto; su un altro scende più in basso, così il rilascio con ⌥ non fa più il push di un feature branch direttamente su origin/main.',
+    'Tenere un branch, un commit o uno stash trascinato vicino al bordo superiore o inferiore del grafo o di un gruppo della barra laterale fa scorrere la vista, più velocemente quanto più sei vicino al bordo, così puoi rilasciare su un branch che era fuori dallo schermo.',
+    'Il push su un branch creato da origin/main (o da un altro branch condiviso, che quindi traccia) chiede dove fare il push, proponendo per primo il nome del branch stesso. Prima inviava i commit del branch direttamente su origin/main. L’avviso dopo un push indica il branch remoto quando è diverso.',
+    '*Checkout di origin/…* nella palette dei comandi funziona (falliva sempre con “Git non è riuscito a farlo”).',
+    'Il doppio clic su un branch remoto il cui branch locale ha solo commit non ancora inviati passa semplicemente a quel branch; la domanda “sono divergenti. Reset?” resta per quando il remoto ha commit che ti mancano.',
+    'Interrompi chiede prima conferma ogni volta che ci sono conflitti già risolti, anche dopo un pull, dopo aver riaperto l’app o per un merge iniziato in un terminale (prima interrompeva subito e le risoluzioni andavano perse).',
+    'Spuntare *Amend* mostra sempre il messaggio dell’ultimo commit, anche quando il modulo conteneva un modello o una bozza, che altrimenti finiva nel commit al suo posto. La bozza torna quando togli la spunta da Amend o dopo l’amend.',
+    '*Metti tutto in stage* e *Togli tutto dallo stage* agiscono sui file mostrati quando è stato digitato un filtro (prima mettevano in stage tutto, file nascosti compresi); il campo del filtro resta visibile finché un filtro è attivo, così si può sempre cancellare.',
+    'Lo stage da tastiera mantiene la posizione: dopo Space viene selezionato il file successivo, così ↓ Space ↓ Space scende lungo l’elenco (prima ↓ tornava al primo file).',
+    'Salvare un conflitto risolto apre il file successivo con conflitti invece di tornare ogni volta all’elenco.',
+    'Trascinare un branch in una seconda finestra funziona dopo un trascinamento nella barra laterale della prima (lì i rilasci venivano rifiutati finché non terminava un trascinamento nel grafo).',
+  ],
+  '1.2.1': [
+    'Trascinare un branch attivo in un altro worktree sul branch corrente (ad es. *Rebase di feature su develop* mentre sei su develop) funziona: il worktree si apre nella sua scheda, o viene in primo piano se è già aperto, e il rebase, il merge o il cherry-pick viene eseguito lì. Prima falliva perché git non fa il checkout dello stesso branch in due worktree.',
+    'Trascinare il bordo superiore del terminale, o il bordo del pannello dei dettagli posizionato sotto il grafo, non fa più saltare su e giù il pannello e il testo del terminale.',
+    'I branch remoti su origin compaiono nel grafo senza “origin/” (l’icona della nuvola indica che sono sul remoto); gli altri remoti mantengono il nome. La voce del menu contestuale ora è *Copia nome del branch* (*Copia nome del tag* per i tag) e copia un branch remoto senza il remoto, ad es. `fix/x` per `origin/fix/x`.',
+    'Gli avatar degli uccelli sono più marcati: colori più intensi e il becco, gli occhi, la cresta, le ali o la coda che caratterizzano ogni specie disegnati più grandi, così gli autori si distinguono meglio nel grafo, in modalità chiara e scura.',
+    'Le etichette della barra degli strumenti (Impostazioni ▸ Layout ▸ Etichette ▸ *Icona e testo quando c’è spazio*) ora compaiono non appena i pulsanti con le loro etichette ci stanno davvero, in base alla tua lingua, alla dimensione del testo e ai pulsanti scelti, invece che solo oltre una larghezza fissa.',
+    'Il pulsante Annulla nella barra degli strumenti ha l’etichetta sotto l’icona e si attenua quando non c’è nulla da annullare, come gli altri pulsanti (prima mostrava “↶ Annulla” affiancati, sempre in evidenza).',
+  ],
   '1.2.0': [
     'Le etichette dei branch nel grafo non restano più sbiadite dopo un trascinamento di cui l’app ha perso la fine (il branch attivo sembrava disattivato). *Interrompi squash* nella notifica di uno squash ora chiede conferma, come nella barra.',
     'Il pull, o lo spostamento di main su origin/main, non si blocca più su file che hai già copiato a mano: quando ogni file d’intralcio ha già esattamente il contenuto in arrivo, il messaggio lo dice e *Sostituisci i file e riprova* completa l’operazione. Quando a intralciare sono file non tracciati, il messaggio ora dice di spostarli o eliminarli, e non propone più uno stash che non servirebbe.',
