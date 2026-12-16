@@ -11,10 +11,10 @@
 
 <p align="center">
   <a href="https://github.com/Jarvis219/gitloom-site/releases/latest/download/GitLoom.dmg"><b>Download for macOS</b></a> ·
-  <a href="https://gitloom-site.vercel.app">Website</a> ·
-  <a href="https://gitloom-site.vercel.app/docs/">Docs</a> ·
-  <a href="https://gitloom-site.vercel.app/changelog/">Changelog</a> ·
-  <a href="https://gitloom-site.vercel.app/support/">Support</a>
+  <a href="https://gitloom.jarvistran.it.com">Website</a> ·
+  <a href="https://gitloom.jarvistran.it.com/docs/">Docs</a> ·
+  <a href="https://gitloom.jarvistran.it.com/changelog/">Changelog</a> ·
+  <a href="https://gitloom.jarvistran.it.com/support/">Support</a>
 </p>
 
 <picture>
@@ -61,24 +61,24 @@ curl -LO https://github.com/Jarvis219/gitloom-site/releases/latest/download/GitL
 Requirements: macOS 14 or later on Apple silicon, and git 2.40 or later (`xcode-select --install` or Homebrew).
 
 Updates are signed with an EdDSA key and checked before they install; GitLoom installs only newer versions.
-See [Security](https://gitloom-site.vercel.app/security/) for how to verify a download.
+See [Security](https://gitloom.jarvistran.it.com/security/) for how to verify a download.
 
 ## Help
 
-- [Docs](https://gitloom-site.vercel.app/docs/): the window, everyday work, history, tools, accounts, AI and settings.
-- [Support](https://gitloom-site.vercel.app/support/): fixes for the most common questions.
+- [Docs](https://gitloom.jarvistran.it.com/docs/): the window, everyday work, history, tools, accounts, AI and settings.
+- [Support](https://gitloom.jarvistran.it.com/support/): fixes for the most common questions.
 - [Report a bug](https://github.com/Jarvis219/gitloom-site/issues/new?labels=bug) or
   [request a feature](https://github.com/Jarvis219/gitloom-site/issues/new?labels=enhancement). Issues are public:
   never paste tokens, passwords, SSH keys or private code.
 - Security problems: please don't open a public issue. See
-  [Report a vulnerability](https://gitloom-site.vercel.app/security/#report).
+  [Report a vulnerability](https://gitloom.jarvistran.it.com/security/#report).
 
 GitLoom is free to use. Its source code isn't published; this repository holds the website, the releases and the
-issue tracker. See [Privacy](https://gitloom-site.vercel.app/privacy/) and [Terms](https://gitloom-site.vercel.app/terms/).
+issue tracker. See [Privacy](https://gitloom.jarvistran.it.com/privacy/) and [Terms](https://gitloom.jarvistran.it.com/terms/).
 
 ## This repository
 
-The website at [gitloom-site.vercel.app](https://gitloom-site.vercel.app) is built with [Astro](https://astro.build)
+The website at [gitloom.jarvistran.it.com](https://gitloom.jarvistran.it.com) is built with [Astro](https://astro.build)
 in 16 languages and deployed by Vercel on every push to `main`. The app's update feed is `public/appcast.xml`.
 
 ```sh

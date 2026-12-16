@@ -16,7 +16,7 @@ const download = landingCopy(locale.code).download;
 const dmg = 'https://github.com/Jarvis219/gitloom-site/releases/latest/download/GitLoom.dmg';
 const releases = await getReleases();
 const latest = releases.find((r) => !r.beta) ?? releases[0];
-const site = Astro.site ?? new URL('https://gitloom-site.vercel.app');
+const site = Astro.site ?? new URL('https://gitloom.jarvistran.it.com');
 const ld = [{
   '@type': 'SoftwareApplication',
   name: 'GitLoom',

@@ -54,7 +54,7 @@ const dl = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="
   <h2 class="sm" id="fs" style="margin-bottom: 28px">{t.factSheet}</h2>
   <div class="tblw"><table class="tbl"><tbody>
     {t.facts.map(([k, v]) => <tr><th scope="row">{k}</th><td>{v}</td></tr>)}
-    <tr><th scope="row">{t.getIt}</th><td><a href={lp(locale, '/download/')} dir="ltr">gitloom-site.vercel.app{lp(locale, '/download')}</a></td></tr>
+    <tr><th scope="row">{t.getIt}</th><td><a href={lp(locale, '/download/')} dir="ltr">gitloom.jarvistran.it.com{lp(locale, '/download')}</a></td></tr>
     <tr><th scope="row">{t.latestVersion}</th><td>{latest ? `${latest.version} · ${formatDate(latest.date, locale)}` : t.firstSoon}</td></tr>
   </tbody></table></div>
   <p style="margin: 32px 0 0" set:html={t.questions} />

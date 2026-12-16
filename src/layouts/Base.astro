@@ -19,7 +19,7 @@ interface Props {
   ogType?: string;
 }
 const { locale, title, description, features = [], imageAlt = 'GitLoom commit graph on macOS', path, ld = [], noindex = false, ogType = 'website' } = Astro.props;
-const site = Astro.site ?? new URL('https://gitloom-site.vercel.app');
+const site = Astro.site ?? new URL('https://gitloom.jarvistran.it.com');
 const href = (l: Locale) => new URL(lp(l, path ?? '/'), site).href;
 const canonical = href(locale);
 const root = new URL('/', site).href;

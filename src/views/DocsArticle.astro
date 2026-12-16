@@ -14,7 +14,7 @@ const doc = docs.find((d) => d.slug === slug)!;
 const i = docs.indexOf(doc);
 const prev = docs[i - 1], next = docs[i + 1];
 const html = await doc.html({ note: all.common.note, caution: all.common.caution, copy: all.common.copy, copyCode: all.common.copyCode });
-const site = Astro.site ?? new URL('https://gitloom-site.vercel.app');
+const site = Astro.site ?? new URL('https://gitloom.jarvistran.it.com');
 const groupName = (g: string) => t.groups[g as keyof typeof t.groups] ?? g;
 const issue = `https://github.com/Jarvis219/gitloom-site/issues/new?labels=docs&title=${encodeURIComponent(`Docs (${locale.code}): ${doc.title}`)}`;
 const ld = [{

@@ -33,7 +33,7 @@ interface Props {
 }
 const { locale = locales[0], title, description, path, crumbs: trail, current = 'other', ld = [], noindex = false, ogType } = Astro.props;
 const c = pagesCopy(locale.code).common;
-const site = Astro.site ?? new URL('https://gitloom-site.vercel.app');
+const site = Astro.site ?? new URL('https://gitloom.jarvistran.it.com');
 const crumbs = [{ name: 'GitLoom', url: new URL(lp(locale, '/'), site).href },
   ...(trail ?? [{ name: title.split(' — ')[0], path }]).map((t) => ({ name: t.name, url: new URL(lp(locale, t.path), site).href }))];
 const parts = path.split('/').filter(Boolean);
