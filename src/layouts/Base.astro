@@ -19,7 +19,7 @@ interface Props {
   ogType?: string;
 }
 const { locale, title, description, features = [], imageAlt = 'GitLoom commit graph on macOS', path, ld = [], noindex = false, ogType = 'website' } = Astro.props;
-const site = Astro.site ?? new URL('https://gitloom.jarvistran.it.com');
+const site = Astro.site ?? new URL('https://gitloom.jarvistran.com');
 const href = (l: Locale) => new URL(lp(l, path ?? '/'), site).href;
 const canonical = href(locale);
 const root = new URL('/', site).href;
@@ -43,7 +43,7 @@ const jsonLd = {
       applicationSubCategory: 'Git client',
       operatingSystem: 'macOS 14 or later',
       softwareRequirements: 'macOS 14 Sonoma or later, Apple silicon',
-      fileSize: '46MB',
+      fileSize: '47MB',
       inLanguage: locale.hreflang,
       availableLanguage: locales.map((l) => l.hreflang),
       description,

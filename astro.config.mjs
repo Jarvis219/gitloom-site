@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 // Vercel sets VERCEL_PROJECT_PRODUCTION_URL (the production domain, without https://) at build time;
 // SITE_URL overrides it (a custom domain set before Vercel knows it).
 const site = process.env.SITE_URL
-  ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'https://gitloom.jarvistran.it.com');
+  ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'https://gitloom.jarvistran.com');
 
 const sitemapLocales = {
   en: 'en', vi: 'vi', ja: 'ja', 'zh-hans': 'zh-Hans', 'zh-hant': 'zh-Hant', ko: 'ko', de: 'de', fr: 'fr',

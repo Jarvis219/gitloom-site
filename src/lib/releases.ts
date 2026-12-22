@@ -60,7 +60,8 @@ const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 export const inline = (s: string) => esc(s)
   .replace(/`([^`]+)`/g, '<code>$1</code>')
   .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-  .replace(/(^|[\s(])\*([^*]+)\*/g, '$1<em>$2</em>')
+  // Chinese, Japanese and Arabic put no space before the emphasis; not after a Latin letter, a path or a tag.
+  .replace(/(^|[^A-Za-z0-9*/.>])\*(?=\S)([^*]*[^*\s])\*/g, '$1<em>$2</em>')
   .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2">$1</a>');
 
 export const formatDate = (iso: string) =>

@@ -11,10 +11,10 @@
 
 <p align="center">
   <a href="https://github.com/Jarvis219/gitloom-site/releases/latest/download/GitLoom.dmg"><b>Download for macOS</b></a> ·
-  <a href="https://gitloom.jarvistran.it.com">Website</a> ·
-  <a href="https://gitloom.jarvistran.it.com/docs/">Docs</a> ·
-  <a href="https://gitloom.jarvistran.it.com/changelog/">Changelog</a> ·
-  <a href="https://gitloom.jarvistran.it.com/support/">Support</a>
+  <a href="https://gitloom.jarvistran.com">Website</a> ·
+  <a href="https://gitloom.jarvistran.com/docs/">Docs</a> ·
+  <a href="https://gitloom.jarvistran.com/changelog/">Changelog</a> ·
+  <a href="https://gitloom.jarvistran.com/support/">Support</a>
 </p>
 
 <picture>
@@ -22,7 +22,7 @@
   <img src="public/shots/graph-light.png" alt="GitLoom showing a repository: coloured branch lanes in the commit graph, the sidebar with branches and tags, and the selected commit's details.">
 </picture>
 
-GitLoom is built with Swift and AppKit, not Electron. It's a 46 MB download for Macs with Apple silicon, needs no
+GitLoom is built with Swift and AppKit, not Electron. It's a 47 MB download for Macs with Apple silicon, needs no
 account and sends no telemetry. It runs your own `git`, so your config, hooks, credentials and aliases all apply,
 and you can switch to the terminal at any moment.
 
@@ -61,24 +61,24 @@ curl -LO https://github.com/Jarvis219/gitloom-site/releases/latest/download/GitL
 Requirements: macOS 14 or later on Apple silicon, and git 2.40 or later (`xcode-select --install` or Homebrew).
 
 Updates are signed with an EdDSA key and checked before they install; GitLoom installs only newer versions.
-See [Security](https://gitloom.jarvistran.it.com/security/) for how to verify a download.
+See [Security](https://gitloom.jarvistran.com/security/) for how to verify a download.
 
 ## Help
 
-- [Docs](https://gitloom.jarvistran.it.com/docs/): the window, everyday work, history, tools, accounts, AI and settings.
-- [Support](https://gitloom.jarvistran.it.com/support/): fixes for the most common questions.
+- [Docs](https://gitloom.jarvistran.com/docs/): the window, everyday work, history, tools, accounts, AI and settings.
+- [Support](https://gitloom.jarvistran.com/support/): fixes for the most common questions.
 - [Report a bug](https://github.com/Jarvis219/gitloom-site/issues/new?labels=bug) or
   [request a feature](https://github.com/Jarvis219/gitloom-site/issues/new?labels=enhancement). Issues are public:
   never paste tokens, passwords, SSH keys or private code.
 - Security problems: please don't open a public issue. See
-  [Report a vulnerability](https://gitloom.jarvistran.it.com/security/#report).
+  [Report a vulnerability](https://gitloom.jarvistran.com/security/#report).
 
 GitLoom is free to use. Its source code isn't published; this repository holds the website, the releases and the
-issue tracker. See [Privacy](https://gitloom.jarvistran.it.com/privacy/) and [Terms](https://gitloom.jarvistran.it.com/terms/).
+issue tracker. See [Privacy](https://gitloom.jarvistran.com/privacy/) and [Terms](https://gitloom.jarvistran.com/terms/).
 
 ## This repository
 
-The website at [gitloom.jarvistran.it.com](https://gitloom.jarvistran.it.com) is built with [Astro](https://astro.build)
+The website at [gitloom.jarvistran.com](https://gitloom.jarvistran.com) is built with [Astro](https://astro.build)
 in 16 languages and deployed by Vercel on every push to `main`. The app's update feed is `public/appcast.xml`.
 
 ```sh
