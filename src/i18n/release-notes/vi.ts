@@ -1,5 +1,12 @@
 // Vietnamese release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.3.1': [
+    'Nút **Update** nằm cố định trên thanh tiêu đề của mọi cửa sổ khi có bản mới, kèm *Restart to Install* hoặc *View Update…* và ghi chú phát hành. Trước đây thông báo tự tắt sau tám giây, và *Remind Me Later* xoá mọi dấu vết của bản cập nhật.',
+    'Danh sách file thay đổi vẫn mượt với hàng nghìn file: cuộn nhanh nhanh hơn khoảng ba lần, và cửa sổ không còn đứng hình vài giây khi file trên đĩa thay đổi trong lúc danh sách đang mở.',
+    'Các phiên terminal trở lại khi mở lại repository: mỗi phiên có lại tên, thư mục và nội dung đã hiển thị, trong một shell mới. Phiên Claude Code đang chạy lúc đó được gợi ý ở dấu nhắc (`claude --resume …`, gõ sẵn nhưng không tự chạy). Phiên bạn tự đóng thì bị quên, và *Settings ▸ Integrations ▸ Terminal ▸ Restore terminal sessions* tắt toàn bộ tính năng.',
+    'Lệnh in ra rất nhiều trong terminal không còn chiếm hàng gigabyte bộ nhớ: 400.000 dòng từng đưa app từ 230 MB lên 2,7 GB và giữ nguyên ở đó, còn app thì bận rất lâu sau khi lệnh đã xong. Giờ bộ nhớ đứng yên.',
+    'Quay lại một tab mà repository của nó vừa có commit mới, graph ở nguyên chỗ bạn đang xem thay vì nhảy về commit đang chọn.',
+  ],
   '1.3.0': [
     'Diff, khung xem file và lịch sử file tô màu cú pháp cho C#, Java, Kotlin, C, C++, Objective-C, Dart, PHP và shader. Scene, prefab và file `.meta` của Unity được tô màu như YAML.',
     'Ảnh động (GIF, PNG động và WebP) chạy được trong diff, có nút tạm dừng, số khung hình và thời lượng.',

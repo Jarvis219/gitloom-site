@@ -1,5 +1,12 @@
 // Korean release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.3.1': [
+    '새 버전이 대기 중인 동안 모든 윈도우의 제목 막대에 **Update** 버튼이 계속 표시되며, *Restart to Install* 또는 *View Update…*와 릴리스 노트를 열 수 있습니다. 이전에는 알림이 8초 뒤 사라졌고 *Remind Me Later*를 누르면 업데이트 흔적이 모두 없어졌습니다.',
+    '변경된 파일 목록이 수천 개 파일에서도 부드럽습니다. 빠른 스크롤이 약 3배 빨라졌고, 목록을 연 채로 디스크의 파일이 바뀌어도 윈도우가 몇 초씩 멈추지 않습니다.',
+    '저장소를 다시 열면 터미널 세션이 돌아옵니다. 각 세션의 이름, 폴더, 화면 내용이 새 셸에서 복원됩니다. 실행 중이던 Claude Code 세션은 프롬프트에 제안됩니다(`claude --resume …`, 입력만 하고 실행하지 않음). 직접 닫은 세션은 기억하지 않으며, *Settings ▸ Integrations ▸ Terminal ▸ Restore terminal sessions*에서 전체를 끌 수 있습니다.',
+    '터미널에서 출력이 많은 명령이 더 이상 기가바이트 단위의 메모리를 차지하지 않습니다. 40만 줄이면 앱이 230 MB에서 2.7 GB로 늘어난 채 유지됐고, 명령이 끝난 뒤에도 오래 바빴습니다. 이제 메모리가 그대로 유지됩니다.',
+    '다른 탭에 있는 동안 새 커밋이 들어온 저장소의 탭으로 돌아오면, 그래프가 선택한 커밋으로 이동하지 않고 보던 위치에 그대로 있습니다.',
+  ],
   '1.3.0': [
     'diff, 파일 보기, 파일 기록에서 C#, Java, Kotlin, C, C++, Objective-C, Dart, PHP, 셰이더에 색이 입혀집니다. Unity의 씬, 프리팹, `.meta` 파일은 YAML로 표시됩니다.',
     '움직이는 이미지(GIF, 애니메이션 PNG, WebP)가 diff에서 재생되며, 일시 정지 버튼과 프레임 수, 길이가 표시됩니다.',

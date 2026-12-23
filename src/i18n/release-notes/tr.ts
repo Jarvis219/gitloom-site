@@ -1,5 +1,12 @@
 // Turkish release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.3.1': [
+    'Yeni bir sürüm beklerken her pencerenin başlık çubuğunda bir **Update** düğmesi kalır; *Restart to Install* veya *View Update…* ile sürüm notlarını açar. Önceden bildirim sekiz saniye sonra kayboluyor, *Remind Me Later* ise güncellemenin tüm izlerini siliyordu.',
+    'Değişen dosyalar listesi binlerce dosyayla da akıcı: hızlı kaydırma yaklaşık üç kat daha hızlı ve liste açıkken diskteki dosyalar değiştiğinde pencere artık saniyelerce donmuyor.',
+    'Bir depo yeniden açıldığında terminal oturumları geri gelir: her biri adı, klasörü ve ekrandakilerle, yeni bir kabukta. Çalışmakta olan bir Claude Code oturumu komut isteminde önerilir (`claude --resume …`, yazılır ama çalıştırılmaz). Kendi kapattığınız oturum unutulur ve *Settings ▸ Integrations ▸ Terminal ▸ Restore terminal sessions* hepsini kapatır.',
+    'Terminalde çok çıktı veren bir komut artık gigabaytlarca bellek tüketmiyor: 400.000 satır uygulamayı 230 MB’tan 2,7 GB’a çıkarıyor, bellek öyle kalıyor ve komut bittikten çok sonra bile uygulama meşgul oluyordu. Artık bellek yerinde kalıyor.',
+    'Deposuna bu arada yeni commit’ler gelen bir sekmeye dönüldüğünde grafik, seçili commit’e atlamak yerine bıraktığınız yerde kalır.',
+  ],
   '1.3.0': [
     'Diff’ler, dosya görünümü ve dosya geçmişi C#, Java, Kotlin, C, C++, Objective-C, Dart, PHP ve shader’ları renklendirir. Unity’nin sahneleri, prefab’ları ve `.meta` dosyaları YAML olarak renklendirilir.',
     'Hareketli görseller (GIF, hareketli PNG ve WebP) diff’te oynatılır; duraklatma düğmesi, kare sayısı ve süre gösterilir.',

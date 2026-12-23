@@ -1,5 +1,12 @@
 // German release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.3.1': [
+    'Eine **Update**-Schaltfläche bleibt in der Titelleiste jedes Fensters, solange eine neue Version wartet, mit *Restart to Install* oder *View Update…* und den Versionshinweisen. Bisher verschwand der Hinweis nach acht Sekunden, und *Remind Me Later* entfernte jede Spur des Updates.',
+    'Die Liste der geänderten Dateien bleibt auch mit Tausenden Dateien flüssig: Schnelles Scrollen ist etwa dreimal so schnell, und das Fenster friert nicht mehr sekundenlang ein, wenn sich Dateien auf der Festplatte ändern, während die Liste geöffnet ist.',
+    'Terminal-Sitzungen kommen zurück, wenn ein Repository wieder geöffnet wird: jede mit ihrem Namen, ihrem Ordner und dem Bildschirminhalt, in einer neuen Shell. Eine laufende Claude-Code-Sitzung wird am Prompt angeboten (`claude --resume …`, eingetippt, aber nicht ausgeführt). Eine Sitzung, die du selbst schließt, wird vergessen, und *Settings ▸ Integrations ▸ Terminal ▸ Restore terminal sessions* schaltet alles ab.',
+    'Ein Befehl, der im Terminal sehr viel ausgibt, belegt nicht mehr Gigabytes an Speicher: 400.000 Zeilen brachten die App von 230 MB auf 2,7 GB, die sie behielt, und sie blieb lange nach Ende des Befehls beschäftigt. Der Speicher bleibt jetzt, wo er war.',
+    'Zurück in einem Tab, dessen Repository inzwischen neue Commits bekommen hat, bleibt der Graph dort, wo du warst, statt zum ausgewählten Commit zu springen.',
+  ],
   '1.3.0': [
     'Diffs, Dateiansicht und Dateiverlauf färben C#, Java, Kotlin, C, C++, Objective-C, Dart, PHP und Shader ein. Szenen, Prefabs und `.meta`-Dateien von Unity werden als YAML eingefärbt.',
     'Animierte Bilder (GIF, animiertes PNG und WebP) laufen im Diff, mit Pausetaste, Anzahl der Einzelbilder und Dauer.',

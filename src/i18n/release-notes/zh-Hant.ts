@@ -1,5 +1,12 @@
 // Traditional Chinese release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.3.1': [
+    '有新版本等待時，每個視窗的標題列都會一直顯示 **Update** 按鈕，可選 *Restart to Install* 或 *View Update…*，並可查看版本說明。以前通知八秒後就消失，按了 *Remind Me Later* 後更新的痕跡全無。',
+    '變更檔案列表在幾千個檔案時依然流暢：快速捲動快了約三倍，列表開啟時磁碟上的檔案發生變化也不會再讓視窗卡住幾秒。',
+    '再次開啟儲存庫時終端機工作階段會還原：每個工作階段的名稱、所在檔案夾和畫面內容都在新的 shell 中回來。當時正在執行的 Claude Code 工作階段會在提示字元處提供（`claude --resume …`，只輸入不執行）。你自己關閉的工作階段會被忘記，*Settings ▸ Integrations ▸ Terminal ▸ Restore terminal sessions* 可關閉整個功能。',
+    '在終端機輸出大量內容的指令不再佔用數 GB 記憶體：40 萬行曾讓 App 從 230 MB 漲到 2.7 GB 且不釋放，指令結束後很久仍在忙碌。現在記憶體保持不變。',
+    '回到一個在此期間儲存庫有了新提交的標籤頁時，圖表停留在你離開的位置，而不是跳到所選提交。',
+  ],
   '1.3.0': [
     '差異、檔案檢視和檔案歷史會為 C#、Java、Kotlin、C、C++、Objective-C、Dart、PHP 和著色器程式碼上色。Unity 的場景、預製件和 `.meta` 檔案會以 YAML 上色。',
     '動態圖片（GIF、動態 PNG 和 WebP）可在差異中播放，並顯示暫停按鈕、影格數和長度。',

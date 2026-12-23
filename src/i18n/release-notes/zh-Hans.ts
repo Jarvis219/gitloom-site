@@ -1,5 +1,12 @@
 // Simplified Chinese release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.3.1': [
+    '有新版本等待时，每个窗口的标题栏都会一直显示 **Update** 按钮，可选 *Restart to Install* 或 *View Update…*，并可查看发行说明。以前通知八秒后就消失，点了 *Remind Me Later* 后更新的痕迹全无。',
+    '变更文件列表在几千个文件时依然流畅：快速滚动快了约三倍，列表打开时磁盘上的文件发生变化也不会再让窗口卡住几秒。',
+    '再次打开仓库时终端会话会恢复：每个会话的名称、所在文件夹和屏幕内容都在新的 shell 中回来。当时正在运行的 Claude Code 会话会在提示符处提供（`claude --resume …`，只输入不执行）。你自己关闭的会话会被忘记，*Settings ▸ Integrations ▸ Terminal ▸ Restore terminal sessions* 可关闭整个功能。',
+    '在终端里输出很多内容的命令不再占用数 GB 内存：40 万行曾让应用从 230 MB 涨到 2.7 GB 且不释放，命令结束后很久仍在忙碌。现在内存保持不变。',
+    '回到一个在此期间仓库有了新提交的标签页时，图表停留在你离开的位置，而不是跳到所选提交。',
+  ],
   '1.3.0': [
     '差异、文件视图和文件历史会为 C#、Java、Kotlin、C、C++、Objective-C、Dart、PHP 和着色器代码着色。Unity 的场景、预制体和 `.meta` 文件按 YAML 着色。',
     '动态图片（GIF、动态 PNG 和 WebP）可在差异中播放，并显示暂停按钮、帧数和时长。',

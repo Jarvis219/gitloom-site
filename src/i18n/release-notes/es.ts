@@ -1,5 +1,12 @@
 // Spanish release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.3.1': [
+    'Un botón **Update** permanece en la barra de título de cada ventana mientras haya una versión nueva esperando, con *Restart to Install* o *View Update…* y las notas de la versión. Antes el aviso desaparecía a los ocho segundos, y *Remind Me Later* borraba todo rastro de la actualización.',
+    'La lista de archivos modificados sigue fluida con miles de archivos: el desplazamiento rápido es unas tres veces más veloz, y la ventana ya no se congela durante segundos cuando los archivos cambian en disco con la lista abierta.',
+    'Las sesiones de terminal vuelven cuando un repositorio se abre de nuevo: cada una con su nombre, su carpeta y lo que había en pantalla, en un shell nuevo. Una sesión de Claude Code que estaba en ejecución se ofrece en el prompt (`claude --resume …`, escrita pero no ejecutada). Una sesión que cierras tú se olvida, y *Settings ▸ Integrations ▸ Terminal ▸ Restore terminal sessions* lo desactiva todo.',
+    'Un comando que imprime mucho en el terminal ya no ocupa gigabytes de memoria: 400.000 líneas llevaban la app de 230 MB a 2,7 GB, que conservaba, y seguía ocupada mucho después de que el comando terminara. Ahora la memoria se queda donde estaba.',
+    'Al volver a una pestaña cuyo repositorio recibió commits nuevos entretanto, el grafo se queda donde lo dejaste en lugar de saltar al commit seleccionado.',
+  ],
   '1.3.0': [
     'Los diffs, la vista de archivo y el historial de archivos colorean C#, Java, Kotlin, C, C++, Objective-C, Dart, PHP y shaders. Las escenas, los prefabs y los archivos `.meta` de Unity se colorean como YAML.',
     'Las imágenes animadas (GIF, PNG animado y WebP) se reproducen en el diff, con botón de pausa, número de fotogramas y duración.',

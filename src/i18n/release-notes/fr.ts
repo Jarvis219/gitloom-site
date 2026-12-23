@@ -1,5 +1,12 @@
 // French release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.3.1': [
+    'Un bouton **Update** reste dans la barre de titre de chaque fenêtre tant qu’une nouvelle version attend, avec *Restart to Install* ou *View Update…* et les notes de version. Auparavant l’avis disparaissait au bout de huit secondes, et *Remind Me Later* effaçait toute trace de la mise à jour.',
+    'La liste des fichiers modifiés reste fluide avec des milliers de fichiers : le défilement rapide est environ trois fois plus vif, et la fenêtre ne se fige plus pendant plusieurs secondes quand des fichiers changent sur le disque alors que la liste est ouverte.',
+    'Les sessions de terminal reviennent quand un dépôt est rouvert : chacune avec son nom, son dossier et ce qui était à l’écran, dans un nouveau shell. Une session Claude Code qui tournait est proposée à l’invite (`claude --resume …`, saisie mais pas exécutée). Une session que vous fermez vous-même est oubliée, et *Settings ▸ Integrations ▸ Terminal ▸ Restore terminal sessions* désactive le tout.',
+    'Une commande qui affiche beaucoup dans le terminal n’occupe plus des gigaoctets de mémoire : 400 000 lignes faisaient passer l’app de 230 Mo à 2,7 Go, qu’elle gardait, et elle restait occupée longtemps après la fin de la commande. La mémoire reste désormais où elle était.',
+    'De retour dans un onglet dont le dépôt a reçu de nouveaux commits entre-temps, le graphe reste là où vous l’aviez laissé au lieu de sauter au commit sélectionné.',
+  ],
   '1.3.0': [
     'Les diffs, la vue de fichier et l’historique des fichiers colorent C#, Java, Kotlin, C, C++, Objective-C, Dart, PHP et les shaders. Les scènes, prefabs et fichiers `.meta` d’Unity sont colorés comme du YAML.',
     'Les images animées (GIF, PNG animé et WebP) sont lues dans le diff, avec un bouton pause, le nombre d’images et la durée.',

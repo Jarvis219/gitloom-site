@@ -1,5 +1,12 @@
 // Polish release notes, item for item with CHANGELOG.md (same order and count per version).
 const notes: Record<string, string[]> = {
+  '1.3.1': [
+    'Przycisk **Update** pozostaje na pasku tytułu każdego okna, dopóki czeka nowa wersja, z *Restart to Install* lub *View Update…* i informacjami o wydaniu. Wcześniej powiadomienie znikało po ośmiu sekundach, a *Remind Me Later* usuwało wszelki ślad aktualizacji.',
+    'Lista zmienionych plików pozostaje płynna przy tysiącach plików: szybkie przewijanie jest około trzy razy szybsze, a okno nie zawiesza się już na kilka sekund, gdy pliki na dysku zmieniają się przy otwartej liście.',
+    'Sesje terminala wracają po ponownym otwarciu repozytorium: każda ze swoją nazwą, folderem i zawartością ekranu, w nowej powłoce. Działająca sesja Claude Code jest proponowana w wierszu poleceń (`claude --resume …`, wpisane, ale nie uruchomione). Sesja zamknięta przez ciebie zostaje zapomniana, a *Settings ▸ Integrations ▸ Terminal ▸ Restore terminal sessions* wyłącza całość.',
+    'Polecenie wypisujące dużo w terminalu nie zajmuje już gigabajtów pamięci: 400 000 wierszy podnosiło zużycie z 230 MB do 2,7 GB, które zostawało, a aplikacja była zajęta długo po zakończeniu polecenia. Teraz pamięć pozostaje bez zmian.',
+    'Po powrocie do karty, której repozytorium dostało w międzyczasie nowe commity, graf zostaje tam, gdzie go zostawiono, zamiast przeskakiwać do zaznaczonego commita.',
+  ],
   '1.3.0': [
     'Diffy, widok pliku i historia plików kolorują C#, Java, Kotlin, C, C++, Objective-C, Dart, PHP i shadery. Sceny, prefaby i pliki `.meta` z Unity są kolorowane jak YAML.',
     'Animowane obrazy (GIF, animowany PNG i WebP) odtwarzają się w diffie, z przyciskiem pauzy, liczbą klatek i czasem trwania.',

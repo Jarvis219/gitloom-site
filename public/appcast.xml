@@ -3,6 +3,30 @@
     <channel>
         <title>GitLoom</title>
         <item>
+            <title>1.3.1</title>
+            <pubDate>Wed, 23 Dec 2026 11:20:34 +0700</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+
+<li>An **Update** button stays in the title bar of every window while a new version waits, with *Restart to Install* or *View Update…* and the release notes. The notice used to disappear after eight seconds, and *Remind Me Later* removed every trace of the update.</li>
+<li>The list of changed files stays smooth with thousands of files: scrolling fast is about three times quicker, and the window no longer freezes for seconds when files change on disk while the list is open.</li>
+<li>Terminal sessions come back when a repository opens again: each one with its name, its folder and what was on screen, in a new shell. A Claude Code session that was running is offered at the prompt (`claude --resume …`, typed but not run). A session you close yourself is forgotten, and *Settings ▸ Integrations ▸ Terminal ▸ Restore terminal sessions* turns it all off.</li>
+<li>A command that prints a lot in the terminal no longer takes gigabytes of memory: 400,000 lines took the app from 230 MB to 2.7 GB, which it kept, and it stayed busy long after the command had ended. Memory now stays where it was.</li>
+<li>Back in a tab whose repository got new commits meanwhile, the graph stays where you left it instead of jumping to the selected commit.</li>
+
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Jarvis219/gitloom-site/releases/download/v1.3.1/GitLoom-1.3.1.zip" length="19423480" type="application/octet-stream" sparkle:edSignature="PUbqAb/ck/kAqGDt7lQsfRiFhsqkrSdDcFWkpbo7p5PFXccaH691oxCAu1tZuxCnb7IK8PxHsHub30jM0FBgCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Jarvis219/gitloom-site/releases/download/v1.3.1/GitLoom10-9.delta" sparkle:deltaFrom="9" length="1488582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zwdXXdLaLKI8l6eu7QJLU5mtacGC4Cs3YHW3qQ39R/Lv5u1yZzABgiaYmHXhsiOfw98Z+I7hPOh9pIO89YiqAg=="/>
+                <enclosure url="https://github.com/Jarvis219/gitloom-site/releases/download/v1.3.1/GitLoom10-8.delta" sparkle:deltaFrom="8" length="3085462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p4poafMnct39nHfGxNNzTw6n63NSd5mLZBrF4jp6ERMtJ33YAkyBUPoURI6QGLnUR4TNnxgn1mnAXmg58ejfCA=="/>
+                <enclosure url="https://github.com/Jarvis219/gitloom-site/releases/download/v1.3.1/GitLoom10-7.delta" sparkle:deltaFrom="7" length="3104786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NTtD6u7VrJLFyGcwONW+Mv5VVIywKh/pQw4K+Rmi768nGx4J/lRNvAd0DUqP0KW40y6x/0KizfcCZpjmJqKtDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.3.0</title>
             <pubDate>Tue, 22 Dec 2026 16:32:06 +0700</pubDate>
             <sparkle:version>9</sparkle:version>
@@ -56,15 +80,6 @@
                 <enclosure url="https://github.com/Jarvis219/gitloom-site/releases/download/v1.2.2/GitLoom8-6.delta" sparkle:deltaFrom="6" length="1958546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="e9znn6PSBSBefABZNxw1d8B5PJFypdc2qkD85mGOjShNvjENv9plvc5pLYEFjjxVX3aWMpAGS3xN7laDxH8GAg=="/>
                 <enclosure url="https://github.com/Jarvis219/gitloom-site/releases/download/v1.2.2/GitLoom8-5.delta" sparkle:deltaFrom="5" length="4355182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VlkOTTbGwmzMNAehClPCSlG57fXP4MwnCIjGlUrFuWOR35nttHHZtFJBuRp2LgYHaZQEUc7qJ9fL1amGd9GIBA=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.1</title>
-            <pubDate>Fri, 04 Dec 2026 08:11:17 +0700</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Jarvis219/gitloom-site/releases/download/v1.2.1/GitLoom-1.2.1.zip" length="18912151" type="application/octet-stream" sparkle:edSignature="ADy50traQN96NmYJAtlKXZNAZJm7LdAHuC5uqgKMYQs+vKeb2VJsYwLfi4YN1ANDznsEVTM0Cf0Q8JRk5wbEAg=="/>
         </item>
     </channel>
 </rss>
